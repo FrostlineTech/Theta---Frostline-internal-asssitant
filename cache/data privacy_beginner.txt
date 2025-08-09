@@ -1,0 +1,3 @@
+<think>
+Data Privacy refers to the measures taken to ensure that personal information is protected against unauthorized access, use, or disclosure.
+</think>
